@@ -1,0 +1,27 @@
+body {
+    background-color: #fde3b8;
+    font-family: Arial, sans-serif;
+}
+
+.login-container {
+    width: 400px;
+    margin: 120px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+button {
+    width: 100%;
+    background: #f5a623;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+}
